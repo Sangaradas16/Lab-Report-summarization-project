@@ -1,0 +1,15 @@
+streamlit
+pandas
+matplotlib
+seaborn
+fpdf
+nest-asyncio
+
+llama-index
+llama-index-llms-groq
+llama-index-embeddings-huggingface
+
+huggingface-hub
+sentence-transformers
+transformers
+torch
